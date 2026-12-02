@@ -904,8 +904,7 @@ async function intro(){
   await walkTo(330);
   narrate('A sunny afternoon by the river… and one door is standing open.');
   st.busy=false;
-  setHotspots([{x:738,y:426,w:86,h:90,label:'Enter the building',onClick:enterPavilion},
-    {x:1030,y:520,w:200,h:150,label:'Trumpet-vine flowers',walk:980,onClick:()=>think('These orange flowers are in full bloom.')}]);
+  setHotspots([{x:738,y:426,w:86,h:90,label:'Enter the building',onClick:enterPavilion}]);
 }
 async function enterPavilion(){
   st.busy=true;setHotspots([]);SND.door();unnarrate();
